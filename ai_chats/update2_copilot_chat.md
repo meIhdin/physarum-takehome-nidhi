@@ -1,4 +1,3 @@
-
 **User:** hey, now i'm working on Update 2 (Extend) in my standalone repo `physarum-takehome-nidhi/update2_extend/`. Please inspect the real files in both AWS repos first so our paths and interfaces match reality:
 
 - In `sample-autonomous-cloud-coding-agents`: check `cdk/src/handlers/shared/types.ts`, `cdk/src/handlers/shared/create-task-core.ts`, `cdk/src/handlers/shared/orchestrator.ts`, `cdk/src/constructs/task-status.ts`, and `AGENTS.md`.
@@ -28,6 +27,8 @@ Create clean, standalone, runnable Python implementations + pytest tests + short
    - Short, clear bullet notes for E1, E6, and D2 covering: where each plugs into the real AWS repos (exact file paths), data/API shape changes, tradeoffs (e.g. storing depends_on in task record vs separate table; PR opened vs tests green vs merged), what belongs in `AGENTS.md` vs what stays out, what can go wrong, and the tests added.
 
 Keep the code clean, readable, zero external paid dependencies (standard library + pytest/pydantic only so I can run pytest locally right away).
+
+---
 
 **Copilot:** I'll start by locating the repos locally.
 

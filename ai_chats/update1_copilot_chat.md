@@ -6,6 +6,7 @@
 
 Keep it clear, practical, and easy to read - no long essays.
 
+---
 
 **Copilot:** I'll start by locating the two repos and the output folder.
 
